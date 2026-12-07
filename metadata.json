@@ -1,0 +1,6 @@
+{
+  "name": "Mickey Talk Studio",
+  "description": "Interactive English speaking practice where Mickey Mouse asks your name and daily routine times with microphone voice recognition and dancing celebrations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
